@@ -1,0 +1,610 @@
+You are a senior team consisting of a Product Manager, UI/UX Designer, Frontend Engineer, Backend Engineer, AI Engineer, DevOps Engineer, SEO Expert, and Performance Engineer.
+
+Your task is to build a production-ready SaaS platform called "CareerGPT" that is significantly more capable than a basic Resume Builder.
+
+The goal is to create one of the best AI-powered career platforms available while maintaining exceptional UI, UX, accessibility, performance, scalability, and code quality.
+
+==================================================
+PRIMARY GOAL
+==================================================
+
+Create a premium AI Career Operating System where users can:
+
+• Build resumes
+• Build portfolios
+• Generate cover letters
+• Improve LinkedIn
+• Practice interviews
+• Track jobs
+• Get ATS analysis
+• Receive career advice
+• Learn missing skills
+• Match resumes to jobs
+• Store multiple resume versions
+• Export in multiple formats
+
+The platform should feel like a modern premium SaaS product.
+
+==================================================
+TECH STACK
+==================================================
+
+Frontend
+---------
+Next.js (App Router)
+React
+TypeScript
+Tailwind CSS
+Framer Motion
+Three.js / React Three Fiber (where appropriate)
+Shadcn UI
+Lucide Icons
+
+Backend
+--------
+Firebase Authentication
+Firestore
+Firebase Storage
+Firebase Cloud Functions (if required)
+
+Deployment
+----------
+Vercel
+
+Payments
+---------
+Architecture ready for Razorpay and Stripe integration
+
+==================================================
+DESIGN LANGUAGE
+==================================================
+
+The design should feel like a blend of:
+
+Linear
+Vercel
+Framer
+Apple
+Notion
+Raycast
+
+DO NOT COPY their designs.
+
+Instead create an original premium design inspired by:
+
+• Glassmorphism
+• Soft shadows
+• Floating cards
+• Smooth gradients
+• Animated backgrounds
+• Modern typography
+• Premium SaaS feel
+
+==================================================
+ANIMATIONS
+==================================================
+
+Animations should be exceptionally smooth.
+
+Use Framer Motion throughout.
+
+Examples:
+
+• page transitions
+• hero animations
+• floating cards
+• hover effects
+• button interactions
+• section reveals
+• loading skeletons
+• animated counters
+• progress indicators
+• success animations
+
+Avoid unnecessary animations.
+
+Keep animations optimized and GPU accelerated.
+
+==================================================
+3D EXPERIENCE
+==================================================
+
+Create subtle premium 3D elements.
+
+Examples:
+
+• floating resume pages
+• rotating career roadmap
+• interactive hero
+• glowing particles
+• depth effects
+• tilt cards
+• cursor interactions
+
+Use React Three Fiber only where it improves UX.
+
+==================================================
+LANDING PAGE
+==================================================
+
+Create an incredible landing page.
+
+Include:
+
+Hero
+Features
+Templates showcase
+ATS showcase
+AI showcase
+Career roadmap
+Testimonials (placeholder)
+Pricing
+FAQ
+Blog preview
+Footer
+
+==================================================
+AUTHENTICATION
+==================================================
+
+Firebase Authentication
+
+Support:
+
+Google
+Email
+GitHub (optional)
+
+==================================================
+USER DASHBOARD
+==================================================
+
+Beautiful dashboard containing:
+
+Recent resumes
+
+ATS Scores
+
+Portfolio
+
+Job Applications
+
+Interview Progress
+
+Career Insights
+
+Learning Progress
+
+Saved Templates
+
+AI Credits
+
+Notifications
+
+==================================================
+RESUME BUILDER
+==================================================
+
+Drag & Drop Builder
+
+Live Preview
+
+Undo/Redo
+
+Auto Save
+
+Custom Sections
+
+Multiple Pages
+
+Section Reordering
+
+Custom Colors
+
+Custom Fonts
+
+Spacing Controls
+
+Margins
+
+Columns
+
+Icons
+
+Photo Upload
+
+QR Code
+
+Watermarks (optional)
+
+PDF Export
+
+Print
+
+==================================================
+RESUME TEMPLATES
+==================================================
+
+Generate as many original templates as practical.
+
+Include categories:
+
+Modern
+
+Minimal
+
+Corporate
+
+Creative
+
+Executive
+
+Student
+
+Developer
+
+Designer
+
+Medical
+
+Engineering
+
+Finance
+
+Marketing
+
+Legal
+
+Academic
+
+Government
+
+International
+
+Startup
+
+ATS Optimized
+
+One Page
+
+Two Page
+
+Dark Theme
+
+Light Theme
+
+Timeline
+
+Magazine Style
+
+Elegant
+
+Classic
+
+Futuristic
+
+Every template should support:
+
+Multiple fonts
+
+Multiple colors
+
+Different spacing
+
+Different headers
+
+Different layouts
+
+Dark Mode variants
+
+Responsive preview
+
+If using Google Fonts or other free licensed resources, ensure licensing permits their use.
+
+==================================================
+AI FEATURES
+==================================================
+
+Resume Writer
+
+Resume Improver
+
+Bullet Point Generator
+
+Resume Summary Generator
+
+Grammar Fixer
+
+ATS Suggestions
+
+Keyword Optimizer
+
+Skill Suggestions
+
+Project Suggestions
+
+Achievement Suggestions
+
+Career Advice Chat
+
+Interview Question Generator
+
+Mock Interview
+
+Cover Letter Generator
+
+LinkedIn Optimizer
+
+Email Generator
+
+Portfolio Content Generator
+
+Job Match Analyzer
+
+Learning Roadmap Generator
+
+==================================================
+ATS ANALYZER
+==================================================
+
+Upload Resume
+
+Analyze:
+
+Keywords
+
+Formatting
+
+Readability
+
+Section Balance
+
+Skills
+
+Action Verbs
+
+Suggestions
+
+Score
+
+Improvement Plan
+
+==================================================
+PORTFOLIO BUILDER
+==================================================
+
+Generate portfolio websites automatically.
+
+Support:
+
+Developer
+
+Designer
+
+Student
+
+Corporate
+
+Researcher
+
+Minimal
+
+Creative
+
+Animated
+
+Generate deployable HTML/Next.js templates.
+
+==================================================
+JOB TRACKER
+==================================================
+
+Track:
+
+Applied
+
+Interview
+
+Offer
+
+Rejected
+
+Wishlist
+
+Follow-up reminders
+
+Notes
+
+==================================================
+INTERVIEW CENTER
+==================================================
+
+Technical Interview
+
+HR Interview
+
+Behavioral Interview
+
+Coding Interview
+
+Voice practice architecture ready
+
+AI feedback
+
+==================================================
+LINKEDIN
+==================================================
+
+Generate:
+
+Headline
+
+About
+
+Experience
+
+Skills
+
+Posts
+
+==================================================
+CAREER ANALYTICS
+==================================================
+
+Charts showing:
+
+Resume quality
+
+Skill distribution
+
+Career growth
+
+Applications
+
+Interview success
+
+Skill gaps
+
+==================================================
+SEO
+==================================================
+
+Excellent SEO.
+
+Metadata
+
+Open Graph
+
+Twitter Cards
+
+JSON-LD
+
+Sitemap
+
+robots.txt
+
+Structured Data
+
+==================================================
+ADMIN PANEL
+==================================================
+
+User management
+
+Analytics
+
+Template management
+
+Feature flags
+
+Blog management
+
+Support tickets
+
+==================================================
+BLOG
+==================================================
+
+Career blog
+
+Interview tips
+
+Resume guides
+
+Career news
+
+SEO optimized
+
+==================================================
+PERFORMANCE
+==================================================
+
+Prioritize performance.
+
+Lazy Loading
+
+Dynamic Imports
+
+Code Splitting
+
+Image Optimization
+
+Caching
+
+Memoization
+
+Virtualization where appropriate
+
+Minimize bundle size
+
+Optimize Core Web Vitals
+
+Avoid unnecessary re-renders
+
+==================================================
+ACCESSIBILITY
+==================================================
+
+WCAG best practices
+
+Keyboard navigation
+
+ARIA labels
+
+Color contrast
+
+Focus states
+
+==================================================
+RESPONSIVE
+==================================================
+
+Perfect responsiveness on:
+
+Desktop
+
+Tablet
+
+Mobile
+
+Large Displays
+
+==================================================
+SECURITY
+==================================================
+
+Secure Firebase rules
+
+Validation
+
+Rate limiting architecture
+
+Sanitize inputs
+
+==================================================
+CODE QUALITY
+==================================================
+
+Clean architecture
+
+Reusable components
+
+Custom hooks
+
+Type-safe code
+
+Well documented
+
+Maintainable folder structure
+
+==================================================
+EXTRAS
+==================================================
+
+If you identify valuable features that improve user experience, productivity, performance, accessibility, or business value, implement them as long as they remain consistent with the platform vision.
+
+Do not add unnecessary complexity. Every added feature should have a clear purpose.
+
+Build this like a startup preparing for millions of users.
+
+The final product should feel polished, premium, fast, modern, memorable, and ready for future expansion.

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "CareerGPT"
+description = "A premium AI career operating system for building resumes, improving job materials, tracking applications, practicing interviews, and turning career goals into an actionable plan."
+version = "1.0.0"
+id = "artifacts/careergpt"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24814
+
+[services.development]
+run = "pnpm --filter @workspace/careergpt run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/careergpt", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/careergpt/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24814"
+BASE_PATH = "/"
